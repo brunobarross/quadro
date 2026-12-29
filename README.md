@@ -4,7 +4,7 @@
   <p><strong>100% offline Android comic &amp; manga reader (<code>.cbz</code> / <code>.cbr</code>) with 60/120 FPS AI Guided View &amp; pop-out speech balloons.</strong></p>
 
   <p>
-    <a href="https://github.com/brunobarross/quadro/releases/latest"><img src="https://img.shields.io/badge/Download-APK%20v1.2.0%20(arm64)-F2C94C?style=for-the-badge&logo=android&logoColor=09090B" alt="Download APK" /></a>
+    <a href="https://github.com/brunobarross/quadro/releases/latest"><img src="https://img.shields.io/badge/Download-APK%20v1.2.1%20(arm64)-F2C94C?style=for-the-badge&logo=android&logoColor=09090B" alt="Download APK" /></a>
     <a href="https://bruninho65.gumroad.com/l/quadro-pro"><img src="https://img.shields.io/badge/Quadro%20Pro-Get%20License-09090B?style=for-the-badge" alt="Get Quadro Pro" /></a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-09090B?style=for-the-badge" alt="100% Offline" />
   </p>
