@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/brunobarross/quadro/releases/latest"><img src="https://img.shields.io/badge/Download-APK%20v1.2.1%20(arm64)-F2C94C?style=for-the-badge&logo=android&logoColor=09090B" alt="Download APK" /></a>
-    <a href="https://bruninho65.gumroad.com/l/quadro-pro"><img src="https://img.shields.io/badge/Quadro%20Pro-Get%20License-09090B?style=for-the-badge" alt="Get Quadro Pro" /></a>
+    <a href="https://altamirobruno.gumroad.com/l/quadro-pro"><img src="https://img.shields.io/badge/Quadro%20Pro-Get%20License-09090B?style=for-the-badge" alt="Get Quadro Pro" /></a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-09090B?style=for-the-badge" alt="100% Offline" />
   </p>
 
@@ -40,7 +40,7 @@ Quadro ships as a **single APK** with zero ads, zero tracking, and zero cloud up
 | Full-series batch AI analysis (`ANALYZE SERIES`) | — | ✅ |
 | Future Pro features + supports indie development | — | ✅ |
 
-👉 **Get your lifetime license key:** [bruninho65.gumroad.com/l/quadro-pro](https://bruninho65.gumroad.com/l/quadro-pro)
+👉 **Get your lifetime license key:** [altamirobruno.gumroad.com/l/quadro-pro](https://altamirobruno.gumroad.com/l/quadro-pro)
 
 ---
 
